@@ -1,0 +1,128 @@
+body{
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #f8f0ff;
+    color: #333;
+}
+
+/* Encabezado principal */
+.hero{
+    background: linear-gradient(135deg, #f3e5ff, #ffffff);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Tarjetas */
+.card-personalizada{
+    background-color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(120, 80, 160, 0.18);
+}
+
+/* Foto circular */
+.foto-perfil{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #d8b4f8;
+    box-shadow: 0 8px 20px rgba(120, 80, 160, 0.25);
+}
+
+/* Títulos */
+.titulo-principal{
+    font-family: 'Playfair Display', serif;
+    color: #8e44ad;
+    font-weight: 700;
+}
+
+.subtitulo{
+    color: #6c757d;
+    font-size: 18px;
+}
+
+/* Botones */
+.btn-lila{
+    background-color: #9b59b6;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-lila:hover{
+    background-color: #7d3c98;
+    color: white;
+}
+
+.btn-outline-lila{
+    border: 1px solid #9b59b6;
+    color: #9b59b6;
+    border-radius: 12px;
+}
+
+.btn-outline-lila:hover{
+    background-color: #9b59b6;
+    color: white;
+}
+
+/* Secciones */
+.seccion{
+    padding: 60px 0;
+}
+
+/* Hobbies */
+.hobby-card{
+    border-radius: 18px;
+    background-color: #ffffff;
+    border: 1px solid #eadcf5;
+    padding: 20px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 6px 15px rgba(120, 80, 160, 0.10);
+}
+
+.hobby-icono{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Formularios */
+.form-control{
+    border-radius: 12px;
+}
+
+.form-control:focus{
+    border-color: #9b59b6;
+    box-shadow: 0 0 0 0.2rem rgba(155, 89, 182, 0.20);
+}
+
+.form-label{
+    font-weight: 600;
+}
+
+/* Footer */
+.footer{
+    background-color: #8e44ad;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Mensajes */
+.alert{
+    border-radius: 15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .foto-perfil{
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero{
+        padding: 40px 0;
+    }
+}
